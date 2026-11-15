@@ -18,7 +18,6 @@ def calculate_emi(principal, annual_rate, months):
         emi = principal * r * factor / (factor - 1)
     return round(emi, 2)
 
-
 def calculate_total_payable(emi, months):
     """Total payable = (rounded) EMI x number of months."""
     return round(emi * months, 2)
